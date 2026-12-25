@@ -8,6 +8,8 @@ We have 500+ successful AI deployments behind us. Pilots go live in weeks, and w
 
 **[Company Brain](https://github.com/with-native/company-brain)** gives every AI agent in your company the same memory, with an owner, a source and a date on every fact. It's the structure we start from with our own clients. You can run it on a laptop, it works with any AI agent, and it's MIT licensed.
 
+**[AI Transformation Skills](https://github.com/with-native/ai-transformation-skills)** help you plan the work with the AI tool you already have. Six skills take you from mapping one department to a 12-month roadmap, with a business case your CFO can check.
+
 ### What we've built with customers
 
 - [Iyuno](https://withnative.com/customers/iyuno) cut invoice processing from days to minutes.
